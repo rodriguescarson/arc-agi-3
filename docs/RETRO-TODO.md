@@ -1,6 +1,10 @@
 # Post-competition retro: to do
 
-Open. Written 2026-11-02, the day the code submissions closed. Do it once the material exists: the paper track
+**Public part done 2026-11-29: see `docs/RETRO.md`.** Still open: the private-board check and the organisers'
+report after 4 Dec (listed in `docs/RETRO.md` section 10). The playbook rules (its Appendix A) were applied to the
+`competition-playbook` skill on 29 Nov.
+
+Written 2026-11-02, the day the code submissions closed. Do it once the material exists: the paper track
 closes 9 Nov 23:59 UTC, and private scores and prizes are announced 4 Dec 2026. Kaggle makes notebooks that are
 linked to writeups public when the competition ends.
 
@@ -37,7 +41,7 @@ linked to writeups public when the competition ends.
 
 ## Output
 
-- `docs/RETRO-2026.md`: the answers, with links to every source read.
+- `docs/RETRO.md` (named `RETRO-2026.md` in the first draft of this list): the answers, with links to every source read.
 - The lessons added to the `competition-playbook` skill, so the next competition starts from them.
 
 ## Sources to read

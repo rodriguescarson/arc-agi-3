@@ -16,7 +16,7 @@ games), downloaded 29 Nov 2026 08:40 UTC. What waits for 4 Dec is listed in sect
 | Why did we not find it? | We had the pieces on 12 Oct (the forum's own guess, a pruned checkpoint, a public notebook with a 48 GB host KV tier) but measured "more streams" at our own operating point (10 streams, unpruned model), declared serving "near its ceiling", and ruled pruned models "not loadable" without trying a loader patch. | Nothing; this is from our own dated docs. |
 | Why did we not act? | We started with 21 days left, and the plan was a set of paired ablations for the paper, whose 1-2-point effects one draw a day could never show. Three of the first nine GPU days gave no valid draw, and Swift's 4.92 on 18 Oct made us drop model and serving work entirely. No dated switch point forced a change. An entrant who worked only the last three weeks, from the same Franzen baseline, reached 51.03 by working on concurrency. | Nothing; this is from our own dated docs. |
 
-**Before the next competition** (full text in Appendix A, proposed for the `competition-playbook` skill):
+**Before the next competition** (full text in Appendix A, now in the `competition-playbook` skill):
 
 - [ ] On entry day, count days left against days the leaders have had, and pick the goal (place, learn, paper).
 - [ ] Measure the gap in noise units. Above about 5 SD over the best open notebook, stop tuning that notebook.
@@ -205,7 +205,7 @@ waits for material. Score = (done + half of partly) / items.
 | Q2 ideas sorted | done (section 4) | |
 | Q3 assumptions tested | done (section 5) | |
 | Q4 decision points | done (section 6) | |
-| Q5 lessons | done (section 8, Appendix A) | Carson approves the playbook edit |
+| Q5 lessons | done (section 8; Appendix A applied to the playbook skill 29 Nov) | |
 | Private-board check | not yet | 4 Dec |
 | Organisers' technical report | not yet | ARC Prize, after 4 Dec |
 
@@ -257,9 +257,9 @@ Not checked or not verifiable:
 - Tokens-per-game figures are our arithmetic (aggregate tok/s x 32,400 s / 110 games), not the teams' numbers.
 - The official ARC Discord, where some top teams were active.
 
-## Appendix A: proposed addition to the `competition-playbook` skill
+## Appendix A: addition to the `competition-playbook` skill (applied 29 Nov)
 
-Shown to Carson for approval; not yet applied to `~/.claude/skills/competition-playbook/SKILL.md`.
+Applied on 29 Nov 2026 on Carson's approval: appended word for word to `~/.claude/skills/competition-playbook/SKILL.md`.
 
 > ## Leaderboard code competitions: close the gap or change the goal (added 2026-11-29)
 >

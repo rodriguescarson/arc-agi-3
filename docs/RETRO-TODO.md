@@ -1,7 +1,8 @@
 # Post-competition retro: to do
 
 **Public part done 2026-11-29: see `docs/RETRO.md`.** Still open: the private-board check and the organisers'
-report after 4 Dec (listed in `docs/RETRO.md` section 10), and Carson's decision on the playbook edit (its Appendix A).
+report after 4 Dec (listed in `docs/RETRO.md` section 10). The playbook rules (its Appendix A) were applied to the
+`competition-playbook` skill on 29 Nov.
 
 Written 2026-11-02, the day the code submissions closed. Do it once the material exists: the paper track
 closes 9 Nov 23:59 UTC, and private scores and prizes are announced 4 Dec 2026. Kaggle makes notebooks that are
